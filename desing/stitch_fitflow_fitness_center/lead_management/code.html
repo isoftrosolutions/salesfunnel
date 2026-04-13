@@ -1,0 +1,293 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Inter:wght@300..700&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#ffffff",
+                    "on-surface": "#e5e2e1",
+                    "surface-tint": "#cdcd00",
+                    "on-tertiary": "#4a007f",
+                    "on-secondary-fixed-variant": "#005314",
+                    "outline": "#939278",
+                    "on-tertiary-container": "#873ccc",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed": "#1d1d00",
+                    "on-primary-container": "#686800",
+                    "surface-dim": "#131313",
+                    "secondary": "#5ce065",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-low": "#1b1b1c",
+                    "surface-container": "#202020",
+                    "surface-container-high": "#2a2a2a",
+                    "surface-container-highest": "#353535",
+                    "on-primary": "#323200",
+                    "inverse-on-surface": "#303030",
+                    "on-tertiary-fixed": "#2c0050",
+                    "surface": "#131313",
+                    "on-secondary": "#00390b",
+                    "surface-variant": "#353535",
+                    "on-error-container": "#ffdad6",
+                    "inverse-primary": "#626200",
+                    "background": "#131313",
+                    "secondary-fixed-dim": "#5ce065",
+                    "outline-variant": "#484832",
+                    "on-secondary-fixed": "#002204",
+                    "tertiary-container": "#f0dbff",
+                    "on-secondary-container": "#003208",
+                    "primary-fixed-dim": "#cdcd00",
+                    "on-error": "#690005",
+                    "secondary-fixed": "#7afe7e",
+                    "surface-bright": "#393939",
+                    "on-tertiary-fixed-variant": "#670fac",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#deb7ff",
+                    "on-primary-fixed-variant": "#494900",
+                    "primary-fixed": "#eaea13",
+                    "tertiary-fixed": "#f0dbff",
+                    "primary-container": "#eaea13",
+                    "on-surface-variant": "#cac8ac",
+                    "inverse-surface": "#e5e2e1",
+                    "secondary-container": "#11a734",
+                    "error": "#ffb4ab",
+                    "primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 bg-[#131313] dark:bg-[#131313] flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden flex items-center justify-center">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Professional headshot of a male sales lead with a confident expression, sharp lighting against a dark studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlYliuL8PZa0FATi-ydtHQoI3p4GeIUF-QSJBOdrDGZ4cYR6dh13LQGpAswFn8eDsskq71tgrwtZhNPYtRf-UudaCQxLD77crN6-Vxvnvq9KYK939Ua2P7fHSevQ06NXXbtZJqlsQ9Htk9pjkfSST0xTcpzihFuwNutxpEMuYlssFKEIPVpdUfRtaCuH0cKF3AtmRDgaN2I3E899p52h2pS6XCKvq3dZC4kpgaVEqLv1IcIpspNKWXSBtlnFa7mNej0Qur7r5LU-Y"/>
+</div>
+<h1 class="font-['Space_Grotesk'] font-bold text-2xl text-[#cdcd00] tracking-tighter">SalesPulse</h1>
+</div>
+<button class="material-symbols-outlined text-[#cdcd00] hover:opacity-80 transition-opacity active:scale-95 duration-150">
+            notifications
+        </button>
+</header>
+<main class="pb-24 pt-4 px-6 max-w-5xl mx-auto">
+<!-- Dashboard Summary (Asymmetric Header) -->
+<div class="mb-10 flex flex-col md:flex-row justify-between items-baseline gap-4">
+<div class="flex-1">
+<h2 class="font-headline text-5xl font-bold tracking-tight text-tertiary mb-2">Leads</h2>
+<p class="font-label text-on-surface-variant uppercase tracking-[0.2em] text-[10px]">Pipeline Health: 84% Efficiency</p>
+</div>
+<div class="flex gap-2 w-full md:w-auto">
+<div class="bg-surface-container-low px-6 py-4 rounded-xl flex-1 md:flex-none">
+<span class="block text-[10px] text-on-surface-variant font-label uppercase tracking-widest mb-1">Total Active</span>
+<span class="text-2xl font-headline font-bold text-secondary">1,284</span>
+</div>
+</div>
+</div>
+<!-- Search & Filter Bar -->
+<section class="mb-8 flex flex-col md:flex-row gap-4">
+<div class="relative flex-1 group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary-fixed">search</span>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-4 pl-12 pr-4 text-on-surface focus:ring-0 transition-all border-b-2 border-transparent focus:border-primary" placeholder="Search by name, company, or owner..." type="text"/>
+</div>
+<button class="bg-surface-container-low hover:bg-surface-container-high text-on-surface px-6 py-4 rounded-xl flex items-center justify-center gap-2 transition-all active:scale-95">
+<span class="material-symbols-outlined">filter_list</span>
+<span class="font-label text-xs uppercase tracking-widest">Filters</span>
+</button>
+</section>
+<!-- Lead Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Lead Card 1: New -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary-fixed hover:bg-surface-container-high transition-all group">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-xl font-bold text-tertiary leading-tight">Sarah Jenkins</h3>
+<p class="text-on-surface-variant text-sm">TechFlow Solutions</p>
+</div>
+<span class="bg-primary-container text-on-primary-fixed text-[10px] font-label font-bold px-3 py-1 rounded-full uppercase tracking-tighter">New</span>
+</div>
+<div class="space-y-4 mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">person</span>
+<span class="text-xs text-on-surface-variant font-label">Assigned: <span class="text-tertiary">Alex Rivera</span></span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">schedule</span>
+<span class="text-xs text-on-surface-variant font-label">Created: <span class="text-tertiary">2h ago</span></span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-surface-container-highest hover:bg-on-surface-variant/20 py-2 rounded-lg text-xs font-label uppercase tracking-widest transition-colors active:scale-95">View</button>
+<button class="flex-1 bg-primary-fixed text-on-primary-fixed py-2 rounded-lg text-xs font-bold font-label uppercase tracking-widest transition-colors active:scale-95">Contact</button>
+</div>
+</div>
+<!-- Lead Card 2: Contacted -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-outline-variant hover:bg-surface-container-high transition-all">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-xl font-bold text-tertiary leading-tight">Marcus Thorne</h3>
+<p class="text-on-surface-variant text-sm">Global Logistics Co.</p>
+</div>
+<span class="bg-surface-container-highest text-on-surface-variant text-[10px] font-label font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Contacted</span>
+</div>
+<div class="space-y-4 mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">person</span>
+<span class="text-xs text-on-surface-variant font-label">Assigned: <span class="text-tertiary">Alex Rivera</span></span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">history</span>
+<span class="text-xs text-on-surface-variant font-label">Last Touch: <span class="text-tertiary">Yesterday</span></span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-surface-container-highest hover:bg-on-surface-variant/20 py-2 rounded-lg text-xs font-label uppercase tracking-widest transition-colors active:scale-95">Logs</button>
+<button class="flex-1 bg-surface-container-highest hover:bg-on-surface-variant/20 py-2 rounded-lg text-xs font-label uppercase tracking-widest transition-colors active:scale-95">Follow-up</button>
+</div>
+</div>
+<!-- Lead Card 3: Interested (Glass Accent) -->
+<div class="relative bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary hover:bg-surface-container-high transition-all overflow-hidden">
+<div class="absolute -right-8 -top-8 w-24 h-24 bg-secondary/10 blur-3xl rounded-full"></div>
+<div class="flex justify-between items-start mb-6 relative z-10">
+<div>
+<h3 class="font-headline text-xl font-bold text-tertiary leading-tight">Elena Volkov</h3>
+<p class="text-on-surface-variant text-sm">Prism Media Group</p>
+</div>
+<span class="bg-secondary-container text-on-secondary-fixed text-[10px] font-label font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Interested</span>
+</div>
+<div class="space-y-4 mb-6 relative z-10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-secondary" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="text-xs text-on-surface-variant font-label">Deal Value: <span class="text-secondary">$12,500</span></span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">person</span>
+<span class="text-xs text-on-surface-variant font-label">Assigned: <span class="text-tertiary">Sarah Wu</span></span>
+</div>
+</div>
+<div class="flex gap-2 relative z-10">
+<button class="flex-1 bg-secondary text-on-secondary py-2 rounded-lg text-xs font-bold font-label uppercase tracking-widest transition-colors active:scale-95">Send Proposal</button>
+</div>
+</div>
+<!-- Lead Card 4: Closed -->
+<div class="bg-surface-container-lowest opacity-60 p-6 rounded-xl border-l-4 border-tertiary/20 grayscale hover:grayscale-0 hover:opacity-100 transition-all">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-xl font-bold text-tertiary leading-tight">James Sterling</h3>
+<p class="text-on-surface-variant text-sm">Sterling &amp; Sons</p>
+</div>
+<span class="bg-surface-container-highest text-on-surface-variant text-[10px] font-label font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Closed</span>
+</div>
+<div class="space-y-4 mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">check_circle</span>
+<span class="text-xs text-on-surface-variant font-label">Status: <span class="text-tertiary">Won</span></span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-surface-container-highest py-2 rounded-lg text-xs font-label uppercase tracking-widest cursor-not-allowed">Archived</button>
+</div>
+</div>
+<!-- Lead Card 5: New (High Intent) -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary-fixed hover:bg-surface-container-high transition-all">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-xl font-bold text-tertiary leading-tight">Clara Oswald</h3>
+<p class="text-on-surface-variant text-sm">Tardis Rentals</p>
+</div>
+<span class="bg-primary-container text-on-primary-fixed text-[10px] font-label font-bold px-3 py-1 rounded-full uppercase tracking-tighter">New</span>
+</div>
+<div class="space-y-4 mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">person</span>
+<span class="text-xs text-on-surface-variant font-label">Assigned: <span class="text-tertiary">Alex Rivera</span></span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-surface-container-highest hover:bg-on-surface-variant/20 py-2 rounded-lg text-xs font-label uppercase tracking-widest transition-colors active:scale-95">View</button>
+<button class="flex-1 bg-primary-fixed text-on-primary-fixed py-2 rounded-lg text-xs font-bold font-label uppercase tracking-widest transition-colors active:scale-95">Contact</button>
+</div>
+</div>
+<!-- Lead Card 6: Interested -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary hover:bg-surface-container-high transition-all">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-xl font-bold text-tertiary leading-tight">David Rossi</h3>
+<p class="text-on-surface-variant text-sm">BAU Cyber</p>
+</div>
+<span class="bg-secondary-container text-on-secondary-fixed text-[10px] font-label font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Interested</span>
+</div>
+<div class="space-y-4 mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">calendar_today</span>
+<span class="text-xs text-on-surface-variant font-label">Next Call: <span class="text-tertiary">Monday, 10 AM</span></span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-surface-container-highest hover:bg-on-surface-variant/20 py-2 rounded-lg text-xs font-label uppercase tracking-widest transition-colors active:scale-95">Reschedule</button>
+<button class="flex-1 bg-secondary text-on-secondary py-2 rounded-lg text-xs font-bold font-label uppercase tracking-widest transition-colors active:scale-95">Prepare</button>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB for Adding Lead -->
+<div class="fixed bottom-24 right-6 z-40">
+<button class="bg-[#cdcd00] text-[#1d1d00] w-14 h-14 rounded-full shadow-2xl flex items-center justify-center active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 bg-[#131313]/60 backdrop-blur-xl dark:bg-[#131313]/60 z-50 h-20 rounded-t-xl shadow-[0_-8px_30px_rgb(0,0,0,0.12)]">
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#cdcd00] font-bold active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">filter_list</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Leads</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">add_circle</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Add</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">leaderboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Ranks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest">Admin</span>
+</a>
+</nav>
+</body></html>

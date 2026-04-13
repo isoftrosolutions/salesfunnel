@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lead Detail | SalesPulse</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#ffffff",
+                    "on-surface": "#e5e2e1",
+                    "surface-tint": "#cdcd00",
+                    "on-tertiary": "#4a007f",
+                    "on-secondary-fixed-variant": "#005314",
+                    "outline": "#939278",
+                    "on-tertiary-container": "#873ccc",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed": "#1d1d00",
+                    "on-primary-container": "#686800",
+                    "surface-dim": "#131313",
+                    "secondary": "#5ce065",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-low": "#1b1b1c",
+                    "surface-container": "#202020",
+                    "surface-container-high": "#2a2a2a",
+                    "surface-container-highest": "#353535",
+                    "on-primary": "#323200",
+                    "inverse-on-surface": "#303030",
+                    "on-tertiary-fixed": "#2c0050",
+                    "surface": "#131313",
+                    "on-secondary": "#00390b",
+                    "surface-variant": "#353535",
+                    "on-error-container": "#ffdad6",
+                    "inverse-primary": "#626200",
+                    "background": "#131313",
+                    "secondary-fixed-dim": "#5ce065",
+                    "outline-variant": "#484832",
+                    "on-secondary-fixed": "#002204",
+                    "tertiary-container": "#f0dbff",
+                    "on-secondary-container": "#003208",
+                    "primary-fixed-dim": "#cdcd00",
+                    "on-error": "#690005",
+                    "secondary-fixed": "#7afe7e",
+                    "surface-bright": "#393939",
+                    "on-tertiary-fixed-variant": "#670fac",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#deb7ff",
+                    "on-primary-fixed-variant": "#494900",
+                    "primary-fixed": "#eaea13",
+                    "tertiary-fixed": "#f0dbff",
+                    "primary-container": "#eaea13",
+                    "on-surface-variant": "#cac8ac",
+                    "inverse-surface": "#e5e2e1",
+                    "secondary-container": "#11a734",
+                    "error": "#ffb4ab",
+                    "primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 bg-[#131313] dark:bg-[#131313]">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[#ffffff]">arrow_back</span>
+</button>
+<h1 class="font-['Space_Grotesk'] font-bold text-2xl text-[#cdcd00] tracking-tighter">SalesPulse</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[#353535]">notifications</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high ring-1 ring-outline-variant/30">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a sales executive with soft studio lighting and neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRDsLbfEUg0PaDMfdacu-qwlfXs2nA0gkc4F_NxAKgDyOlX3ogPohwxO2Gz8fYRIpMkMDXAwsb54a_rlDvXcYZidJGxt0-S6Q0dgGPpymq3zNvE2rgU3ED_nk4hFNyy6DUxg2h5yiA5uEfNJ2k9xy39guhA660bIplXPO4f0aEUA9OeI5Ykj5MXielliMvhLnhm2jEVImtDmHctA4rpgjhRerL33Ky3XG2LyWPy9REg420_-4nRnb7zguUBpTH-5ndmO9MpWOlpOk"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-4 pt-6 pb-32">
+<!-- Lead Hero Header -->
+<section class="mb-8">
+<div class="flex flex-col gap-2">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-primary-fixed-dim">Lead Details</span>
+<h2 class="font-headline text-4xl font-bold tracking-tight text-tertiary">Marcus Sterling</h2>
+<div class="flex items-center gap-2 mt-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label text-xs font-bold">High Intent</span>
+<span class="text-on-surface-variant font-label text-xs">Pipeline: Enterprise</span>
+</div>
+</div>
+</section>
+<!-- Bento Layout: Contact & Actions -->
+<div class="grid grid-cols-1 gap-4 mb-8">
+<!-- Contact Card -->
+<div class="bg-surface-container-low rounded-xl p-6 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl" style="font-variation-settings: 'FILL' 1;">contact_page</span>
+</div>
+<div class="space-y-4 relative z-10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed-dim">mail</span>
+<span class="text-on-surface text-sm">m.sterling@atlas-tech.io</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed-dim">call</span>
+<span class="text-on-surface text-sm">+1 (555) 012-9934</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed-dim">location_on</span>
+<span class="text-on-surface text-sm">Austin, Texas</span>
+</div>
+</div>
+</div>
+<!-- Problem Note Section -->
+<div class="bg-surface-container-highest/40 rounded-xl p-6 border-l-4 border-primary-fixed">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">sticky_note_2</span>
+<h3 class="font-headline text-sm font-bold text-tertiary">Problem Note</h3>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed italic">
+                    "Currently scaling the dev team but hitting bottlenecks in cloud infrastructure deployment. Need a solution that reduces latency by 40% while maintaining ISO compliance. Frustrated with existing provider's lack of support."
+                </p>
+</div>
+</div>
+<!-- Vertical Timeline Section -->
+<section class="mb-8">
+<h3 class="font-headline text-xl font-bold text-tertiary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">history</span>
+                Activity Timeline
+            </h3>
+<div class="relative space-y-8 before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-surface-container-high">
+<!-- Timeline Item 1 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">done</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<span class="font-headline text-sm font-bold text-tertiary">Product Demo Delivered</span>
+<span class="font-label text-[10px] text-on-surface-variant">Today, 2:45 PM</span>
+</div>
+<p class="text-on-surface-variant text-xs">Shared Enterprise Cloud dashboard. Client impressed with automation features.</p>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-primary-fixed-dim">mail</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<span class="font-headline text-sm font-bold text-tertiary">Follow-up Email Sent</span>
+<span class="font-label text-[10px] text-on-surface-variant">Yesterday</span>
+</div>
+<p class="text-on-surface-variant text-xs">Pricing breakdown for 50+ seats with premium support package.</p>
+</div>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-primary-fixed-dim">add_task</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<span class="font-headline text-sm font-bold text-tertiary">Lead Created</span>
+<span class="font-label text-[10px] text-on-surface-variant">Oct 12</span>
+</div>
+<p class="text-on-surface-variant text-xs">Inbound inquiry via website landing page.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Dynamic Action Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-outline-variant/10">
+<button class="bg-surface-container-high text-on-surface py-4 px-6 rounded-xl font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-surface-container-highest transition-colors active:scale-95">
+<span class="material-symbols-outlined text-sm">person_add</span>
+                Assign
+            </button>
+<button class="bg-surface-container-high text-on-surface py-4 px-6 rounded-xl font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-surface-container-highest transition-colors active:scale-95">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+                Approve
+            </button>
+<button class="bg-primary-fixed text-on-primary-fixed py-4 px-6 rounded-xl font-headline font-black text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-all active:scale-95 shadow-[0_0_20px_rgba(205,205,0,0.2)]">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">handshake</span>
+                Close Deal
+            </button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 bg-[#131313]/60 backdrop-blur-xl dark:bg-[#131313]/60 z-50 h-20 rounded-t-xl shadow-[0_-8px_30px_rgb(0,0,0,0.12)]">
+<div class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#cdcd00] font-bold active:translate-y-0.5 duration-200">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Leads</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200">
+<span class="material-symbols-outlined text-4xl" data-icon="add_circle">add_circle</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Ranks</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Admin</span>
+</div>
+</nav>
+<!-- Performance HUD (Subtle Overlay for quick context) -->
+<div class="fixed top-24 right-4 hidden lg:block w-64 p-4 bg-surface-container-low/60 backdrop-blur-xl rounded-xl border border-outline-variant/10 shadow-2xl">
+<h4 class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-4">Pipeline Stats</h4>
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<span class="text-xs text-on-surface">Win Prob.</span>
+<span class="text-xl font-headline font-bold text-primary-fixed">84%</span>
+</div>
+<div class="w-full bg-surface-container-high h-1 rounded-full overflow-hidden">
+<div class="bg-primary-fixed h-full w-[84%]"></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[10px] text-on-surface-variant">Est. Revenue</span>
+<span class="text-sm font-bold text-tertiary">$42,500</span>
+</div>
+</div>
+</div>
+</body></html>

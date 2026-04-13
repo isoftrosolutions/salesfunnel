@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SalesPulse Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#ffffff",
+                        "on-surface": "#e5e2e1",
+                        "surface-tint": "#cdcd00",
+                        "on-tertiary": "#4a007f",
+                        "on-secondary-fixed-variant": "#005314",
+                        "outline": "#939278",
+                        "on-tertiary-container": "#873ccc",
+                        "on-background": "#e5e2e1",
+                        "on-primary-fixed": "#1d1d00",
+                        "on-primary-container": "#686800",
+                        "surface-dim": "#131313",
+                        "secondary": "#5ce065",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container-low": "#1b1b1c",
+                        "on-primary": "#323200",
+                        "inverse-on-surface": "#303030",
+                        "on-tertiary-fixed": "#2c0050",
+                        "surface": "#131313",
+                        "on-secondary": "#00390b",
+                        "surface-variant": "#353535",
+                        "on-error-container": "#ffdad6",
+                        "inverse-primary": "#626200",
+                        "background": "#131313",
+                        "surface-container": "#202020",
+                        "secondary-fixed-dim": "#5ce065",
+                        "outline-variant": "#484832",
+                        "on-secondary-fixed": "#002204",
+                        "tertiary-container": "#f0dbff",
+                        "on-secondary-container": "#003208",
+                        "primary-fixed-dim": "#cdcd00",
+                        "on-error": "#690005",
+                        "secondary-fixed": "#7afe7e",
+                        "surface-bright": "#393939",
+                        "on-tertiary-fixed-variant": "#670fac",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#deb7ff",
+                        "on-primary-fixed-variant": "#494900",
+                        "surface-container-low": "#1b1b1c",
+                        "primary-fixed": "#eaea13",
+                        "surface-container-highest": "#353535",
+                        "tertiary-fixed": "#f0dbff",
+                        "primary-container": "#eaea13",
+                        "on-surface-variant": "#cac8ac",
+                        "inverse-surface": "#e5e2e1",
+                        "secondary-container": "#11a734",
+                        "error": "#ffb4ab",
+                        "primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-background min-h-screen pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 bg-[#131313] dark:bg-[#131313] flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<span class="text-[#cdcd00] font-black tracking-tighter font-['Space_Grotesk'] text-2xl">SalesPulse</span>
+</div>
+<div class="hidden md:flex gap-8">
+<a class="text-[#ffffff] font-['Space_Grotesk'] font-bold text-sm hover:opacity-80 transition-opacity" href="#">Home</a>
+<a class="text-[#353535] font-['Space_Grotesk'] font-bold text-sm hover:opacity-80 transition-opacity" href="#">Leads</a>
+<a class="text-[#353535] font-['Space_Grotesk'] font-bold text-sm hover:opacity-80 transition-opacity" href="#">Ranks</a>
+<a class="text-[#353535] font-['Space_Grotesk'] font-bold text-sm hover:opacity-80 transition-opacity" href="#">Admin</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#cdcd00] hover:opacity-80 transition-opacity active:scale-95 duration-150">notifications</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a growth lead with modern lighting and dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAObeTrFRJENSSLUqif7EtsFxTA7ljSp50X29l_btKY7EFaNFuT9Qq1LKioT7s0n_0FeWa4LFEt-Vr8G0LbCTxdnxarB4VssDp_AY6WpOu_VE2xUsYm-9YYlUSNTF7n83FBsbKv0p69gVf_sbMDte_MShS5QBDtZWi2BKtffKfEWSOGvs4xTkNHENYEGSeFCZM1uMUUXIE8wujT8lTkQwsrX_uvHgBByQpjdEsbZTleMIm_UAeBWn9IZ5tdiKbdXq4pZbeL73oP5Wg"/>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-8 md:flex md:gap-8">
+<!-- Sidebar (NavigationDrawer Logic) -->
+<aside class="hidden md:flex flex-col p-6 gap-2 h-full w-80 rounded-r-2xl bg-[#131313] shadow-2xl sticky top-24">
+<div class="mb-8 flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div>
+<h3 class="text-tertiary font-bold text-sm font-['Inter']">Alex Rivera</h3>
+<p class="text-on-background/60 text-xs font-['Inter']">Growth Lead</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="bg-[#cdcd00] text-[#1d1d00] rounded-lg font-bold flex items-center gap-3 p-3 transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-['Inter']">Admin Dashboard</span>
+</a>
+<a class="text-[#ffffff]/60 hover:bg-[#1b1b1c] rounded-lg flex items-center gap-3 p-3 transition-all" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-sm font-['Inter']">Team Overview</span>
+</a>
+<a class="text-[#ffffff]/60 hover:bg-[#1b1b1c] rounded-lg flex items-center gap-3 p-3 transition-all" href="#">
+<span class="material-symbols-outlined">account_tree</span>
+<span class="text-sm font-['Inter']">Pipeline</span>
+</a>
+<a class="text-[#ffffff]/60 hover:bg-[#1b1b1c] rounded-lg flex items-center gap-3 p-3 transition-all" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="text-sm font-['Inter']">Approvals</span>
+</a>
+<a class="text-[#ffffff]/60 hover:bg-[#1b1b1c] rounded-lg flex items-center gap-3 p-3 transition-all mt-4" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-['Inter']">Settings</span>
+</a>
+<a class="text-[#ffffff]/60 hover:bg-[#1b1b1c] rounded-lg flex items-center gap-3 p-3 transition-all" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="text-sm font-['Inter']">Support</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 space-y-12">
+<!-- Hero Stats Section -->
+<section>
+<header class="mb-8">
+<h1 class="font-headline font-black text-5xl md:text-6xl text-tertiary tracking-tight mb-2">Performance HUD</h1>
+<p class="font-body text-on-surface-variant max-w-xl">Live telemetry of your agency's sales velocity and conversion metrics.</p>
+</header>
+<!-- Stats Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Total Revenue -->
+<div class="col-span-1 md:col-span-2 bg-surface-container-low p-8 rounded-xl relative overflow-hidden group">
+<div class="relative z-10">
+<span class="font-label uppercase text-[10px] tracking-[0.2em] text-on-surface-variant">Total Revenue</span>
+<div class="flex items-baseline gap-2 mt-2">
+<span class="font-headline font-bold text-4xl text-primary-fixed">$2.4M</span>
+<span class="text-secondary text-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">trending_up</span> +12%
+                                </span>
+</div>
+</div>
+<div class="absolute -right-12 -bottom-12 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[180px]">payments</span>
+</div>
+</div>
+<!-- Total Leads -->
+<div class="bg-surface-container-low p-8 rounded-xl">
+<span class="font-label uppercase text-[10px] tracking-[0.2em] text-on-surface-variant">Total Leads</span>
+<div class="mt-2">
+<span class="font-headline font-bold text-4xl text-tertiary">14,802</span>
+</div>
+</div>
+<!-- Conversion Rate -->
+<div class="bg-surface-container-low p-8 rounded-xl border-b-2 border-primary-fixed">
+<span class="font-label uppercase text-[10px] tracking-[0.2em] text-on-surface-variant">Conversion Rate</span>
+<div class="mt-2">
+<span class="font-headline font-bold text-4xl text-tertiary">24.8%</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Team & Pending Split View -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Recent Leads (Bento Large) -->
+<div class="lg:col-span-2 bg-surface-container rounded-xl p-8 editorial-shadow">
+<div class="flex justify-between items-center mb-10">
+<h2 class="font-headline font-bold text-2xl text-tertiary">Recent Leads</h2>
+<button class="text-xs font-label uppercase tracking-widest text-[#cdcd00]">View Pipeline</button>
+</div>
+<div class="space-y-6">
+<!-- Lead Item -->
+<div class="flex items-center justify-between p-4 rounded-lg bg-surface-container-lowest/50 hover:bg-surface-container-lowest transition-colors border-l-2 border-secondary group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary-fixed font-bold">JD</div>
+<div>
+<h4 class="font-body font-bold text-tertiary">Jordan Davies</h4>
+<p class="text-on-surface-variant text-xs">Enterprise SaaS Package</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-headline font-bold text-tertiary">$12,400</p>
+<span class="text-[10px] uppercase font-label tracking-widest text-on-surface-variant">2 mins ago</span>
+</div>
+</div>
+<!-- Lead Item -->
+<div class="flex items-center justify-between p-4 rounded-lg bg-surface-container-lowest/50 hover:bg-surface-container-lowest transition-colors border-l-2 border-primary-fixed group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary-fixed font-bold">MK</div>
+<div>
+<h4 class="font-body font-bold text-tertiary">Mila Kovic</h4>
+<p class="text-on-surface-variant text-xs">Strategic Consulting</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-headline font-bold text-tertiary">$45,000</p>
+<span class="text-[10px] uppercase font-label tracking-widest text-on-surface-variant">15 mins ago</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pending Approvals (Asymmetric Stack) -->
+<div class="bg-surface-container-low rounded-xl p-8">
+<h2 class="font-headline font-bold text-2xl text-tertiary mb-8">Pending Approvals</h2>
+<div class="space-y-4">
+<div class="p-4 rounded-lg bg-surface-container-highest/30 border border-outline-variant/10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="text-[10px] uppercase font-label tracking-widest text-secondary">Commission Claim</span>
+</div>
+<p class="text-sm font-body text-on-surface mb-4">Sarah Connor requested $1,250 for Q3 Lead Gen bonus.</p>
+<div class="flex gap-2">
+<button class="flex-1 py-2 bg-primary-fixed text-on-primary-fixed text-xs font-bold rounded-md">Approve</button>
+<button class="flex-1 py-2 bg-surface-container-highest text-tertiary text-xs font-bold rounded-md">Review</button>
+</div>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-highest/30 border border-outline-variant/10 opacity-60">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">description</span>
+<span class="text-[10px] uppercase font-label tracking-widest text-on-surface-variant">Contract Update</span>
+</div>
+<p class="text-sm font-body text-on-surface mb-2">Revised SLA for Global Dynamics.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Performance HUD -->
+<section class="bg-surface-container-low rounded-xl p-8">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline font-bold text-2xl text-tertiary">Top Performers</h2>
+<div class="flex gap-2">
+<span class="px-4 py-1 bg-surface-container-highest rounded-full text-[10px] font-bold text-primary-fixed font-label uppercase">Weekly</span>
+<span class="px-4 py-1 bg-transparent rounded-full text-[10px] font-bold text-on-surface-variant font-label uppercase">Monthly</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Performer Card -->
+<div class="p-6 bg-surface-container rounded-xl flex items-center gap-4 group hover:bg-surface-container-highest transition-colors">
+<div class="relative">
+<img class="w-16 h-16 rounded-lg object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="portrait of a male sales agent in a modern studio with cool lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpG0l-0-nzrmRsWKfgGOBwKepnoflVd2ZISVSxfyFi8Ag308QCBad2MQYeJAraTKUEUQpD3LTMGOs2Qvor_Oil4RfK8QPIQ1s_W243bgZUHM64f7RO9cLGEEr2klv1OfeUKvwf_MGwW7C6j71G7UmWKOtEzkTJVNkF7-QtHojBf8kupD9IDtIIp6nFqENpVql7yVcLDWEJvllgLtoXDZCE418F8r8CP9chZlnwA_E0govzq8ocpJw1ViKltg691lsgdgyFEAWWA10"/>
+<div class="absolute -top-2 -right-2 w-6 h-6 bg-secondary rounded-full flex items-center justify-center text-[10px] font-black text-on-secondary">1</div>
+</div>
+<div>
+<h4 class="font-body font-bold text-tertiary">Marcus Reed</h4>
+<p class="text-on-surface-variant text-xs mb-2">128 Deals Closed</p>
+<div class="h-1 w-32 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[92%]"></div>
+</div>
+</div>
+</div>
+<!-- Performer Card -->
+<div class="p-6 bg-surface-container rounded-xl flex items-center gap-4 group hover:bg-surface-container-highest transition-colors">
+<div class="relative">
+<img class="w-16 h-16 rounded-lg object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="portrait of a female sales professional with professional attire and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxkZ8WScuXy4uqshyVK2qI4--LeHm026-3VUO8tMMnnLwG0RR0Pa1-gZ2km9CV9ifbWKXyBwh81wTjrvdSKwzhgBGEOOQDZJ-pz7yQod8cOXn_-ClXp-zbUpOaoAvQxkxtN6taf8J3VUGaF7_wKqyJoiYAjbKlTVl0UkWFQ7sUVH6F8W8cpYytZ4Vf9-WqnJgjvLTlqaBzPfhIK3okVCOA9KVPIp4GBOEUotnrDaaJo4A60PxvzDgxbZ2RhloJpuoLl0orHaO2zm4"/>
+<div class="absolute -top-2 -right-2 w-6 h-6 bg-primary-fixed rounded-full flex items-center justify-center text-[10px] font-black text-on-primary-fixed">2</div>
+</div>
+<div>
+<h4 class="font-body font-bold text-tertiary">Elena Vance</h4>
+<p class="text-on-surface-variant text-xs mb-2">114 Deals Closed</p>
+<div class="h-1 w-32 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-primary-fixed w-[84%]"></div>
+</div>
+</div>
+</div>
+<!-- Performer Card -->
+<div class="p-6 bg-surface-container rounded-xl flex items-center gap-4 group hover:bg-surface-container-highest transition-colors">
+<div class="relative">
+<img class="w-16 h-16 rounded-lg object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="portrait of a male employee with a warm expression and dynamic office lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSOHpOSppidz3uesDGBc3l5gyqLcIuxz7_EdWgi2P86NlF3pRTzvymlrnnsSnd34hQodoYYDDPCZbNKke8VWlMOiExZ63_SePwE2oVUxKSQFJAJhkQ22YnUQOi-5el-zOP9YfnVWMHikz39caHZE-6Z8bfFGaM79pxvzDiQl_uHxo1mkf2B4Z9syOwciyw7Hewx114xjnMLRaB__lZZHgT1A3qjZ5deMAotR1TLqEx1O8EjZlI-HP1dnPcw2udCIVtqJRIsrQj6uc"/>
+<div class="absolute -top-2 -right-2 w-6 h-6 bg-surface-container-highest rounded-full flex items-center justify-center text-[10px] font-black text-tertiary">3</div>
+</div>
+<div>
+<h4 class="font-body font-bold text-tertiary">David Chen</h4>
+<p class="text-on-surface-variant text-xs mb-2">98 Deals Closed</p>
+<div class="h-1 w-32 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-on-surface-variant w-[65%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 h-20 rounded-t-xl bg-[#131313]/60 backdrop-blur-xl dark:bg-[#131313]/60 z-50 shadow-[0_-8px_30px_rgb(0,0,0,0.12)]">
+<a class="flex flex-col items-center justify-center text-[#cdcd00] font-bold active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined">filter_list</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Leads</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined text-4xl text-[#cdcd00]">add_circle</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Ranks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Admin</span>
+</a>
+</nav>
+</body></html>

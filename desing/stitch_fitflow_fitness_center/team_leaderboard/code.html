@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SalesPulse Leaderboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#ffffff",
+                    "on-surface": "#e5e2e1",
+                    "surface-tint": "#cdcd00",
+                    "on-tertiary": "#4a007f",
+                    "on-secondary-fixed-variant": "#005314",
+                    "outline": "#939278",
+                    "on-tertiary-container": "#873ccc",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed": "#1d1d00",
+                    "on-primary-container": "#686800",
+                    "surface-dim": "#131313",
+                    "secondary": "#5ce065",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-low": "#1b1b1c",
+                    "on-primary": "#323200",
+                    "inverse-on-surface": "#303030",
+                    "on-tertiary-fixed": "#2c0050",
+                    "surface": "#131313",
+                    "on-secondary": "#00390b",
+                    "surface-variant": "#353535",
+                    "on-error-container": "#ffdad6",
+                    "inverse-primary": "#626200",
+                    "background": "#131313",
+                    "surface-container": "#202020",
+                    "secondary-fixed-dim": "#5ce065",
+                    "outline-variant": "#484832",
+                    "on-secondary-fixed": "#002204",
+                    "tertiary-container": "#f0dbff",
+                    "on-secondary-container": "#003208",
+                    "primary-fixed-dim": "#cdcd00",
+                    "on-error": "#690005",
+                    "secondary-fixed": "#7afe7e",
+                    "surface-bright": "#393939",
+                    "on-tertiary-fixed-variant": "#670fac",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#deb7ff",
+                    "on-primary-fixed-variant": "#494900",
+                    "surface-container-high": "#2a2a2a",
+                    "primary-fixed": "#eaea13",
+                    "surface-container-highest": "#353535",
+                    "tertiary-fixed": "#f0dbff",
+                    "primary-container": "#eaea13",
+                    "on-surface-variant": "#cac8ac",
+                    "inverse-surface": "#e5e2e1",
+                    "secondary-container": "#11a734",
+                    "error": "#ffb4ab",
+                    "primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-glow {
+            box-shadow: 0 0 20px rgba(205, 205, 0, 0.15);
+        }
+        .editorial-mask {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 bg-[#131313] dark:bg-[#131313] flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest border border-outline-variant/20">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close-up professional headshot of a smiling male growth lead in a modern dark studio setting with soft side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXb-ZAV7to2XXLNViuZj7fTs0gWPUY5FEw9j40kxIfBNzdVuC3lwAvf-z-Zrn2aUvK5AId8yo5OA9H6Z_4CypBFUR6aIYU512zl05cAKsr5LqoOZuV8Hbw7MQdI6k02es8ygSs5qp99k0ed3LlDCU8Tvy4hu0GpSxKcUGGO3yk76vJx3Jd2feofqs31ZtXoVvmJIg4meZuClkPWA1MB8uvD305Yj_o7RMQisYJZ1UJiSTzplFzm1AK09qDm3fc-nHHSI0Vc6e8jUc"/>
+</div>
+<h1 class="font-headline font-black tracking-tighter text-2xl text-[#cdcd00]">SalesPulse</h1>
+</div>
+<button class="material-symbols-outlined text-[#cdcd00] hover:opacity-80 transition-opacity active:scale-95 duration-150">
+            notifications
+        </button>
+</header>
+<main class="pb-24 px-4 max-w-2xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mt-8 mb-10">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-primary-fixed-dim/70 mb-2 block">Performance HUD</span>
+<h2 class="font-headline font-bold text-5xl tracking-tight text-tertiary leading-none">THE ELITE<br/><span class="text-primary-fixed">BOARD.</span></h2>
+<p class="text-on-surface-variant mt-4 text-sm max-w-[80%] leading-relaxed">Closing the gap between ambition and results. Tracking live revenue and high-value deal velocity.</p>
+</section>
+<!-- Top Performer Hero Card (Asymmetric) -->
+<div class="relative mb-12">
+<div class="absolute -top-4 -right-2 bg-secondary-container text-on-secondary-container px-4 py-1 rounded-full font-label text-[10px] font-bold tracking-widest uppercase z-10 flex items-center gap-2 shadow-xl">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                Top Alpha
+            </div>
+<div class="bg-surface-container-low rounded-xl p-6 relative overflow-hidden group kinetic-glow border-l-4 border-primary-fixed">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-fixed/5 rounded-full -mr-16 -mt-16 blur-2xl"></div>
+<div class="flex items-end justify-between relative z-10">
+<div class="flex flex-col gap-4">
+<div class="w-16 h-16 rounded-lg overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500 border border-outline-variant/30">
+<img alt="Winner" class="w-full h-full object-cover" data-alt="Professional portrait of a confident woman with high-fashion lighting, dark charcoal background, sophisticated and focused expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqev_O2tGlAF5FqmTA8sPFWhd2K_eu9DvyxT7ra4QCK4D_DkPqFCU-sUYyRdQUnWoYSMPaRr7lqoNz2NEZLj-m16llAPLDV4orlQvfByv0x2YD3K4P0Zgr_1wkiPw4xeWjnQLF2GY5M--GexsE-VRneJfNaaQhkyVkmgFsTcbMBUJryJ6s4S7Gakdx_dnZ1OF6y9g9bdKLRrS9x_riZGdMPtkJ4BP61imaFPajGxQtBV618WY9TYxn5lFsUbSVECwC8FRTbawB2KY"/>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold text-tertiary">Sarah Jenkins</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mt-1">Senior Account Executive</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline text-4xl font-black text-primary-fixed tracking-tighter">$428.5K</div>
+<div class="font-label text-[10px] text-secondary tracking-widest uppercase mt-1 flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span>
+                            +12% vs last month
+                        </div>
+</div>
+</div>
+<div class="mt-8 flex gap-8 relative z-10">
+<div>
+<div class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest mb-1">Deals Closed</div>
+<div class="text-xl font-bold text-tertiary">42</div>
+</div>
+<div>
+<div class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest mb-1">Win Rate</div>
+<div class="text-xl font-bold text-tertiary">68%</div>
+</div>
+<div>
+<div class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest mb-1">Lead Rank</div>
+<div class="text-xl font-bold text-primary-fixed">#1</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Leaderboard Filter Tabs -->
+<div class="flex items-center gap-4 mb-8 overflow-x-auto no-scrollbar pb-2">
+<button class="bg-primary-fixed text-on-primary-fixed px-6 py-2 rounded-lg font-label text-xs font-bold whitespace-nowrap active:scale-95 duration-150">Revenue</button>
+<button class="bg-surface-container-high text-on-surface px-6 py-2 rounded-lg font-label text-xs font-bold whitespace-nowrap hover:bg-surface-container-highest transition-colors active:scale-95 duration-150">Deals</button>
+<button class="bg-surface-container-high text-on-surface px-6 py-2 rounded-lg font-label text-xs font-bold whitespace-nowrap hover:bg-surface-container-highest transition-colors active:scale-95 duration-150">Quota %</button>
+</div>
+<!-- The List (Editorial Style) -->
+<div class="space-y-4">
+<!-- Rank 2 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-low/50 hover:bg-surface-container-low transition-all duration-300 group">
+<div class="flex items-center gap-5">
+<div class="font-headline text-2xl font-bold text-on-surface-variant/40 group-hover:text-tertiary transition-colors w-6">02</div>
+<div class="w-12 h-12 rounded-full overflow-hidden border border-outline-variant/10">
+<img alt="Rank 2" class="w-full h-full object-cover" data-alt="Portrait of a young male professional in a tech setting, soft rim lighting, modern office blur background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmK7ZiNmaymG7eVtIrQSiVL_sGwAZMAJP5JCFYcQ0iJKyI2COzKBzsMvNXtcRjC9ZNPOB1uqmHUZ8U8XXQdJu5YEf48NRfehmmW23lkDYG9ZChy3FzqZi-_K4gQ_tqXxPdDcOGjOpHpFafZ0fd-wxfoo_00oGmMaDxsm8SQgLb3vY-t0s6rPd66LmCzSaHyqakGNQkqpKHVIp7nY8XyQNXgJi9vwYfTNjYgqszNVhjrVeo_YTN6ucsh2PyMlVznXzXSEMy3JyNEtU"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-tertiary">Marcus Thorne</h4>
+<p class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest mt-0.5">38 Deals • $390.2K</p>
+</div>
+</div>
+<div class="text-right">
+<div class="h-1.5 w-24 bg-surface-container-highest rounded-full overflow-hidden mb-2">
+<div class="h-full bg-secondary-container w-[92%]"></div>
+</div>
+<span class="text-[10px] font-label text-secondary font-bold uppercase tracking-tighter">92% of Goal</span>
+</div>
+</div>
+<!-- Rank 3 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-low/50 hover:bg-surface-container-low transition-all duration-300 group">
+<div class="flex items-center gap-5">
+<div class="font-headline text-2xl font-bold text-on-surface-variant/40 group-hover:text-tertiary transition-colors w-6">03</div>
+<div class="w-12 h-12 rounded-full overflow-hidden border border-outline-variant/10">
+<img alt="Rank 3" class="w-full h-full object-cover" data-alt="Close up of a female executive looking into camera, professional lighting, corporate dark palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz6AhIGN17VBphUR29bKYu-Y8VfJC7_NiiNecDguL59OROsPCHAplVVDuun4bSyB6aBzhOpnwRcVWzaavKpFwEFfwCaU_gHNcbm1sa3ut5yq8cFM6EcLpkn9nRNENSyhHja7wnc4Kof9Jc0dSI0RjcBYsWA0uUkontusxFt-Hg7Lq04w08ZIpBYgha2UOUZitny5qkrroRubJJWQIBUG2E8588zDiKUcRWrtl__K7N4JwFo1VZZrHYsqLVA0sIl4SDRWKIlvJ56rw"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-tertiary">Elena Rodriguez</h4>
+<p class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest mt-0.5">31 Deals • $315.8K</p>
+</div>
+</div>
+<div class="text-right">
+<div class="h-1.5 w-24 bg-surface-container-highest rounded-full overflow-hidden mb-2">
+<div class="h-full bg-primary-fixed w-[85%]"></div>
+</div>
+<span class="text-[10px] font-label text-on-surface-variant font-bold uppercase tracking-tighter">85% of Goal</span>
+</div>
+</div>
+<!-- Rank 4 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-low/50 hover:bg-surface-container-low transition-all duration-300 group">
+<div class="flex items-center gap-5">
+<div class="font-headline text-2xl font-bold text-on-surface-variant/40 group-hover:text-tertiary transition-colors w-6">04</div>
+<div class="w-12 h-12 rounded-full overflow-hidden border border-outline-variant/10">
+<img alt="Rank 4" class="w-full h-full object-cover" data-alt="Portrait of a male sales director, sophisticated attire, moody lighting, blurred architectural background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnulbQs1EcWAgzJszGgi3xqwW4r3ij9GuM8FIGLAcK4FwX2e5o39Nh7QUDuQ4STdIVHf1nW1zeX76emT6m0UUuawl04VKQ4hzDS06fV3NBndom4ZP_9p3MtDJPc_hZsWlx6J7UYfOjqVYtAMgESXgWmz8Ggsc4tEXGxAc3Ahxr65l9-_AIkTXy26fGUMrkR-zvN6aDnHg4niBYl81AnaKl4djHLKaoe-Cby3LcxeE-JhkFG9q6_jkulMCcpZirdBpB6VqcJRrpRQk"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-tertiary">David Chen</h4>
+<p class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest mt-0.5">29 Deals • $285.0K</p>
+</div>
+</div>
+<div class="text-right">
+<div class="h-1.5 w-24 bg-surface-container-highest rounded-full overflow-hidden mb-2">
+<div class="h-full bg-primary-fixed w-[78%]"></div>
+</div>
+<span class="text-[10px] font-label text-on-surface-variant font-bold uppercase tracking-tighter">78% of Goal</span>
+</div>
+</div>
+<!-- Rank 5 (Current User Focus) -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-primary-fixed/5 border border-primary-fixed/20 group relative">
+<div class="absolute -left-1 top-1/2 -translate-y-1/2 h-8 w-1 bg-primary-fixed rounded-full"></div>
+<div class="flex items-center gap-5">
+<div class="font-headline text-2xl font-black text-primary-fixed w-6">05</div>
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary-fixed">
+<img alt="You" class="w-full h-full object-cover" data-alt="Profile photo of the user, casual professional style, warm studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFsUNl28QxeWMOedN-5Sh9Vhy0VmBhuu9f0e4YdlLMGqsi5ywlVC5Uj0qUfCKlxNeQi9VLcJlQpKKtuba51oU7BdXJ8A1VvHoZ13V4e-qTYLvdrTbq5__RZw4JLzJi8Fg5g9FseMDCS23a6n-isSeXTAk7NzC2rsh0R1zAjvnT_BGaw6kzKLZ_rmjhNzXSSNCRdE4RzLLSdcl6bXaFlFjpDFnwKtUP22if0cm87yU36dfCk4mFpF0NQDTuIqSm69E0M8WYJjjMHFs"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-tertiary flex items-center gap-2">
+                            Alex Rivera 
+                            <span class="bg-primary-fixed text-on-primary-fixed text-[8px] px-1.5 py-0.5 rounded uppercase font-black tracking-widest">You</span>
+</h4>
+<p class="text-[10px] font-label text-primary-fixed uppercase tracking-widest mt-0.5">26 Deals • $242.1K</p>
+</div>
+</div>
+<div class="text-right">
+<div class="h-1.5 w-24 bg-surface-container-highest rounded-full overflow-hidden mb-2">
+<div class="h-full bg-primary-fixed w-[65%]"></div>
+</div>
+<span class="text-[10px] font-label text-primary-fixed font-bold uppercase tracking-tighter">65% of Goal</span>
+</div>
+</div>
+</div>
+<!-- Bottom Call to Action -->
+<div class="mt-12 p-8 rounded-2xl bg-surface-container-high relative overflow-hidden border border-outline-variant/10">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-8xl">military_tech</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-tertiary mb-2">Next Tier: Platinum</h4>
+<p class="text-sm text-on-surface-variant mb-6 leading-relaxed">You're $8K away from the next reward tier and a spot in the Top 3. Close one more deal to trigger the bonus.</p>
+<button class="w-full bg-primary-fixed text-on-primary-fixed font-label text-sm font-bold py-4 rounded-lg active:scale-[0.98] transition-transform flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">rocket_launch</span>
+                BOOST PIPELINE
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 bg-[#131313]/60 backdrop-blur-xl dark:bg-[#131313]/60 z-50 h-20 rounded-t-xl shadow-[0_-8px_30px_rgb(0,0,0,0.12)]">
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined">filter_list</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Leads</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Add</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#cdcd00] font-bold active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Ranks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ffffff]/40 hover:text-[#ffffff] transition-colors active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-1">Admin</span>
+</a>
+</nav>
+</body></html>
